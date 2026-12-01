@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "2e144d97_9f22cdb2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1002825
+      },
+      "writtenOn": "2026-12-01T15:44:27Z",
+      "side": 1,
+      "message": "Tested on AST2600 without -u flag. The HID gadget bound to the correct controller, and both keyboard and mouse worked in the KVM console. I updated the commit message with the test results.",
+      "parentUuid": "8b4f4aae_311caa9f",
+      "revId": "56a3428cbc4426384d6581fc7f8f51349843911a",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "e4334fb0_1ced479a",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 6
