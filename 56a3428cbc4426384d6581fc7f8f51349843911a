@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4334fb0_1ced479a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002825
+      },
+      "writtenOn": "2026-12-01T12:57:06Z",
+      "side": 1,
+      "message": "@jae.yoo@oss.qualcomm.com may I ask for your review too?",
+      "revId": "56a3428cbc4426384d6581fc7f8f51349843911a",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    }
+  ]
+}
