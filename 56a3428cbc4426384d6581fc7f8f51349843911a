@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b4f4aae_311caa9f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1001886
+      },
+      "writtenOn": "2026-12-01T13:27:19Z",
+      "side": 1,
+      "message": "Thank you for this change. Finding the hub through the aspeed_vhub driver is better than using a fixed path. The selection is predictable, and a missing driver is already handled.\n\nI have a few small comments below. \n\nOne question: did you test this on AST2500, AST2600 or NPCM? The commit message only mentions AST2750.",
+      "revId": "56a3428cbc4426384d6581fc7f8f51349843911a",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "e4334fb0_1ced479a",
