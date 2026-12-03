@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71fbd82c_03f081c3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001397
+      },
+      "writtenOn": "2026-12-03T18:48:29Z",
+      "side": 1,
+      "message": "LGTM. +1",
+      "revId": "0d40a5b7697a6e11ddec0ceddec5705d5f546137",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d018026_d298fe84",
+        "filename": "ikvm_input.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1001397
+      },
+      "writtenOn": "2026-12-03T18:48:29Z",
+      "side": 1,
+      "message": "Name order is fine with me, it picks 12060000 on AST2700 and -u covers other setups. create_usbhid.sh still hard-codes the hub name per SoC, so the two could be aligned in a follow-up.",
+      "revId": "0d40a5b7697a6e11ddec0ceddec5705d5f546137",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6070a5e3_dd329909",
+        "filename": "ikvm_input.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1001397
+      },
+      "writtenOn": "2026-12-03T18:48:29Z",
+      "side": 1,
+      "message": "nit: this still shows the old hard-coded devices path.",
+      "revId": "0d40a5b7697a6e11ddec0ceddec5705d5f546137",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    }
+  ]
+}
