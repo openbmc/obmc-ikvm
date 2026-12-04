@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9828ef7e_66e1990e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002825
+      },
+      "writtenOn": "2026-12-04T10:41:09Z",
+      "side": 1,
+      "message": "@jae.yoo@oss.qualcomm.com @wangmin@phytium.com.cn may I ask for review one more time. No functional changes, just updated sysfs path examples in the comments.",
+      "revId": "c000c92e60c64fe184af4092ec18758d67466fd9",
+      "serverId": "adbd0a64-1f21-4d83-b585-671fe73cb6e4"
+    }
+  ]
+}
